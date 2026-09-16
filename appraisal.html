@@ -104,7 +104,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 		<div id="init-lacking"><p>Browser lacks capabilities required to play.</p><p>Upgrade or switch to another browser.</p></div>
 		<div id="init-loading"><div>Loading&hellip;</div></div>
 	</div>
-	<tw-storydata name="appraisal" startnode="4" creator="Twine" creator-version="2.10.0" format="SugarCube" format-version="2.37.3" ifid="82a1f325-5f5c-4b52-b4ef-ef0fe638bf4d" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'); /*this is for font */
+	<tw-storydata name="appraisal" startnode="4" creator="Twine" creator-version="2.11.1" format="SugarCube" format-version="2.37.3" ifid="82a1f325-5f5c-4b52-b4ef-ef0fe638bf4d" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'); /*this is for font */
 
 .big-button-container .link-internal {
   display: inline-block;
@@ -131,6 +131,15 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 
 .big-button-container {
   text-align: center;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Geo&display=swap');
+
+.story-title {
+    font-family: 'Geo', sans-serif;
+    font-size: 2em;
+    font-weight: 300;
+    text-align: center;
 }
 
 #ui-menu, 
@@ -306,7 +315,7 @@ body {
 </script><tw-passagedata pid="1" name="Step1" tags="" position="500,125" size="100,100">&lt;&lt;set $AppraisalKnowledge + 1&gt;&gt;&lt;&lt;type 60ms&gt;&gt;\
 &#39;&#39;You are working in the Archive of Scotia&#39;&#39;
 
-It&#39;s 4:45pm on a Monday. You have received a phone call.
+It&#39;s 4:45pm on a Thursday. You have just received a phone call.
 
 You pick up the phone.
 
@@ -338,7 +347,7 @@ You: //&quot;Fascinating! Please tell me about...&quot;//
 [[Subject and content|Room4]]
 [[Ownership|Room5]]
 [[Physical condition|Room6]]
-[[Terms of donation|Room7]]
+[[Terms of transfer|Room7]]
 \&lt;&lt;/type&gt;&gt;
 
 
@@ -349,12 +358,16 @@ From what you&#39;ve heard, it sounds like the archive could be best placed with
 
 The physical condition of the archive is also unclear, and it sounds like there&#39;s a lot of books and objects which you might not normally take.
 
-[[Go back to the call to find out more|Step3]]
+But what have you missed out on without asking more questions...
+
+[[Go back to the start|Step0]]
 &lt;&lt;/type&gt;&gt;
 
 </tw-passagedata><tw-passagedata pid="4" name="Step0" tags="" position="500,0" size="100,100">&lt;div style=&quot;text-align: center;&quot;&gt;
-  &lt;img src=&quot;https://raw.githubusercontent.com/JamTost/archivestory/main/images/appraisalmountain.png&quot; alt=&quot;Hero&quot; style=&quot;width: 300px; height: auto; border-radius: 8px; margin-bottom: 0.2em;&quot;/&gt;
-&lt;/div&gt;
+  &lt;img src=&quot;https://scotichronicon.neocities.org/horrorsdither.png&quot; alt=&quot;Hero&quot; style=&quot;width: auto; height: 310px; border-radius: 8px; margin-bottom: 0.2em;&quot;/&gt;
+  &lt;div class=&quot;story-title&quot;&gt;
+   Appraise the Archive: Adventure Awaits!
+  &lt;/div&gt;
 &lt;div class=&quot;big-button-container&quot;&gt;
   &lt;&lt;link &quot;START&quot;&gt;&gt;
     &lt;&lt;goto &quot;Step1&quot;&gt;&gt;
@@ -408,7 +421,7 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 [[Subject and content|Room4]]
 [[Ownership|Room5]]
 [[Physical condition|Room6]]
-[[Terms of donation|Room7]]
+[[Terms of transfer|Room7]]
 		&lt;&lt;/type&gt;&gt;
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="8" name="Room3" tags="" position="625,500" size="100,100">&lt;&lt;if $visitedRooms.includes(&quot;Room3&quot;)&gt;&gt;&lt;&lt;goto &quot;Hub&quot;&gt;&gt;&lt;&lt;else&gt;&gt;
@@ -440,7 +453,7 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 [[Subject and content|Room4]]
 [[Ownership|Room5]]
 [[Physical condition|Room6]]
-[[Terms of donation|Room7]]
+[[Terms of transfer|Room7]]
 		&lt;&lt;/type&gt;&gt;
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/if&gt;&gt;
@@ -473,7 +486,7 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 [[Subject and content|Room4]]
 [[Ownership|Room5]]
 [[Physical condition|Room6]]
-[[Terms of donation|Room7]]
+[[Terms of transfer|Room7]]
 		&lt;&lt;/type&gt;&gt;
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/if&gt;&gt;
@@ -506,7 +519,7 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 [[Type of material|Room3]]
 [[Ownership|Room5]]
 [[Physical condition|Room6]]
-[[Terms of donation|Room7]]
+[[Terms of transfer|Room7]]
 		&lt;&lt;/type&gt;&gt;
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/if&gt;&gt;
@@ -539,7 +552,7 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 [[Type of material|Room3]]
 [[Subject and content|Room4]]
 [[Physical condition|Room6]]
-[[Terms of donation|Room7]]
+[[Terms of transfer|Room7]]
 		&lt;&lt;/type&gt;&gt;
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="12" name="Hub" tags="" position="500,625" size="100,100">Hang on a minute pal, you still need to find out about...
@@ -550,7 +563,7 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 &lt;&lt;if not $visitedRooms.includes(&quot;Room4&quot;)&gt;&gt;&lt;li&gt;[[Subject and content|Room4]]&lt;/li&gt;&lt;&lt;/if&gt;&gt;
 &lt;&lt;if not $visitedRooms.includes(&quot;Room5&quot;)&gt;&gt;&lt;li&gt;[[Ownership|Room5]]&lt;/li&gt;&lt;&lt;/if&gt;&gt;
 &lt;&lt;if not $visitedRooms.includes(&quot;Room6&quot;)&gt;&gt;&lt;li&gt;[[Physical condition|Room6]]&lt;/li&gt;&lt;&lt;/if&gt;&gt;
-&lt;&lt;if not $visitedRooms.includes(&quot;Room7&quot;)&gt;&gt;&lt;li&gt;[[Terms of donation|Room7]]&lt;/li&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $visitedRooms.includes(&quot;Room7&quot;)&gt;&gt;&lt;li&gt;[[Terms of transfer|Room7]]&lt;/li&gt;&lt;&lt;/if&gt;&gt;
 &lt;/ul&gt;</tw-passagedata><tw-passagedata pid="13" name="Step4" tags="" position="425,900" size="100,100">&#39;&#39;Hang on a wee minute!&#39;&#39; Let&#39;s chat about what we&#39;ve found out so far.&lt;br&gt;
 &lt;&lt;set $code = $code ?? &quot;&quot;&gt;&gt;
 &lt;label&gt;Enter the password to continue: &lt;&lt;textbox &quot;$code&quot; &quot;&quot;&gt;&gt;&lt;/label&gt;
@@ -596,7 +609,7 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 [[Type of material|Room3]]
 [[Subject and content|Room4]]
 [[Ownership|Room5]]
-[[Terms of donation|Room7]]
+[[Terms of transfer|Room7]]
 		&lt;&lt;/type&gt;&gt;
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/if&gt;&gt;
@@ -605,9 +618,15 @@ It&#39;s always best to try and find out a bit more before declining an offer, t
 
 //&quot;This is pretty much how it came to me&quot;//
 
-//&quot;I&#39;ve had it here for a few years now, I started trying to sort it out, but gave up.//
+//&quot;I&#39;ve had it here for a few years now, I started trying to sort it out, but gave up//
 
 //&quot;I&#39;m sure you&#39;ll have better luck!&quot;//
+
+...
+
+//&quot;Oh and another thing I forgot to mention...&quot;//
+
+//&quot;I&#39;m moving house in a couple of weeks, so this will need moving soon&quot;//
 
 ...
 
@@ -737,16 +756,16 @@ You start digging deeper into the box.
 
 There are stacks and stacks of handwritten diaries detailing the everyday life and career of Ms Famous Footballer. From a quick flick through, the entries seem to date from her teenage years right up until 10 years ago. Most diaries are in good condition, but there is a slight smell of mould. The correspondence seems quite old, potentially from family members. There is also a pile of magazines, but it&#39;s not immediately clear why these are here.
 
-&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
+&lt;&lt;timed 6s&gt;&gt;&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;&lt;&lt;/timed&gt;&gt;
 
-What do you want to do?
-
+&lt;&lt;timed 8s&gt;&gt;What do you want to do?&lt;&lt;/timed&gt;&gt;
+&lt;&lt;timed 10s&gt;&gt;
 [[Keep this box|KeepBox1]]
 
 [[Leave this box|LeaveBox1]]
 
 [[Have a think about it and look at the other boxes|Step6]]
-</tw-passagedata><tw-passagedata pid="22" name="KeepBox1" tags="" position="500,1325" size="100,100">&lt;&lt;set $box1 = &quot;kept&quot;&gt;&gt;
+&lt;&lt;/timed&gt;&gt;</tw-passagedata><tw-passagedata pid="22" name="KeepBox1" tags="" position="500,1325" size="100,100">&lt;&lt;set $box1 = &quot;kept&quot;&gt;&gt;
 &lt;&lt;run $boxesKept.push(&quot;Box1&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Step6&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="23" name="LeaveBox1" tags="" position="500,1425" size="100,100">&lt;&lt;set $box1 = &quot;left&quot;&gt;&gt;
@@ -795,15 +814,16 @@ Surrounded by all sorts of boxes...
 &lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
 You unpack some weighty recipe books from the top of the box, the usual suspects (Nigella etc.). These have been well used! Beneath them is a folder containing financial documents and household papers, such as utility bills and guarantees for electrical goods. As you open this folder an SD card falls out. There is also a pile of books that seem to have been written about Ms Famous Footballer. They&#39;re not annotated and don&#39;t seem to have been used very much. 
 
-&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
+&lt;&lt;timed 6s&gt;&gt;&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;&lt;&lt;/timed&gt;&gt;
 
-What do you want to do?
-
+&lt;&lt;timed 8s&gt;&gt;What do you want to do?&lt;&lt;/timed&gt;&gt;
+&lt;&lt;timed 10s&gt;&gt;
 [[Keep this box|KeepBox2]]
 
 [[Leave this box|LeaveBox2]]
 
 [[Have a think about it and look at the other boxes|Step6]]
+&lt;&lt;/timed&gt;&gt;
 </tw-passagedata><tw-passagedata pid="27" name="KeepBox2" tags="" position="625,1325" size="100,100">&lt;&lt;set $box2 = &quot;kept&quot;&gt;&gt;
 &lt;&lt;run $boxesKept.push(&quot;Box2&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Step6&quot;&gt;&gt;
@@ -816,7 +836,7 @@ What do you want to do?
 	&lt;&lt;set _allRoomsVisited = $visitedRooms.includes(&quot;Room1&quot;) and $visitedRooms.includes(&quot;Room2&quot;) and $visitedRooms.includes(&quot;Room3&quot;) and $visitedRooms.includes(&quot;Room4&quot;) and $visitedRooms.includes(&quot;Room5&quot;) and $visitedRooms.includes(&quot;Room6&quot;) &gt;&gt;
 &lt;&lt;/silent&gt;&gt;
 	&lt;&lt;if _allRoomsVisited&gt;&gt;
-    &#39;&#39;Terms of donation&#39;&#39;
+    &#39;&#39;Terms of transfer&#39;&#39;
 		&lt;&lt;type 60ms&gt;&gt;
 		//&quot;Oh well I don&#39;t know much about these things. What&#39;s the difference between a deposit and a donation? While a purchase might be nice... I&#39;d rather it just went to a good home where people can learn about Ms Famous Footballer.&quot;//
 		&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
@@ -826,7 +846,7 @@ What do you want to do?
 		[[Continue the conversation|Step4]]
 		&lt;&lt;/type&gt;&gt;
 	&lt;&lt;else&gt;&gt;
-    &#39;&#39;Terms of donation&#39;&#39;
+    &#39;&#39;Terms of transfer&#39;&#39;
 		&lt;&lt;type 60ms&gt;&gt;
 		//&quot;Oh well I don&#39;t know much about these things. What&#39;s the difference between a deposit and a donation? While a purchase might be nice... I&#39;d rather it just went to a good home where people can learn about Ms Famous Footballer.&quot;//		
         &lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
@@ -845,7 +865,7 @@ What do you want to do?
 &lt;&lt;/if&gt;&gt;
 </tw-passagedata><tw-passagedata pid="30" name="Box5" tags="" position="1000,1100" size="100,100">&#39;&#39;Box 5&#39;&#39;
 &lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
-This box doesn&#39;t have anything to identify its contents, but it sounds a bit rattly when you pick it up. Inside are bundles of newspapers, as well as stubs of press cuttings. There is also a ring binder full of action shots, presumably of Ms Famous Footballer. Rattling around in the bottom of the box are a few pairs of glasses, as well as some empty and unused notebooks.
+This box doesn&#39;t have anything to identify its contents, but it sounds a bit rattly when you pick it up. Inside are bundles of newspapers, as well as stubs of press cuttings. There is also a ring binder labelled &#39;action shots&#39;, presumably of Ms Famous Footballer. Rattling around in the bottom of the box are a few pairs of glasses, as well as some empty and unused notebooks.
 
 &lt;&lt;timed 6s&gt;&gt;&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;&lt;&lt;/timed&gt;&gt;
 
@@ -886,15 +906,16 @@ That box isn&#39;t for you
 &lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
 You excavate the posters, most of these seem to be for art exhibitions in Germany. Some of them are torn and are starting to curl at the edges. There are six pairs of old gloves, some of which are starting to disintegrate. They are also quite pungent! The football shirts are all for the national team, with Ms Famous Footballer&#39;s name and number on the back. None of them are signed or have any distinguishing marks, but they appear in good condition. The trophies and medals are loose and rattling around in the bottom of the box. Most seem to actually be from youth tournaments, and there&#39;s no sign of the Gowden Bitt.
 
-&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
+&lt;&lt;timed 6s&gt;&gt;&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;&lt;&lt;/timed&gt;&gt;
 
-What do you want to do?
-
+&lt;&lt;timed 8s&gt;&gt;What do you want to do?&lt;&lt;/timed&gt;&gt;
+&lt;&lt;timed 10s&gt;&gt;
 [[Keep this box|KeepBox3]]
 
 [[Leave this box|LeaveBox3]]
 
 [[Have a think about it and look at the other boxes|Step6]]
+&lt;&lt;/timed&gt;&gt;
 </tw-passagedata><tw-passagedata pid="34" name="KeepBox3" tags="" position="750,1325" size="100,100">&lt;&lt;set $box3 = &quot;kept&quot;&gt;&gt;
 &lt;&lt;run $boxesKept.push(&quot;Box3&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Step6&quot;&gt;&gt;
@@ -905,15 +926,16 @@ What do you want to do?
 &lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
 You lift out the first accordian file, which mostly contains contracts and other professional correspondence. The two remaining accordian files seem to be a mix of correspondence from friends and fans. The two file boxes looks to be drafts for the potential autobiography that the caller mentioned. The folder beneath this contains research which seems to be related to the autobiography. There are a few loose photographs, perhaps these were meant to be included with the book.
 
-&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
+&lt;&lt;timed 6s&gt;&gt;&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;&lt;&lt;/timed&gt;&gt;
 
-What do you want to do?
-
-[[Keep this box|KeepBox4]]  
+&lt;&lt;timed 8s&gt;&gt;What do you want to do?&lt;&lt;/timed&gt;&gt;
+&lt;&lt;timed 10s&gt;&gt;
+[[Keep this box|KeepBox4]]
 
 [[Leave this box|LeaveBox4]]
 
 [[Have a think about it and look at the other boxes|Step6]]
+&lt;&lt;/timed&gt;&gt;
 </tw-passagedata><tw-passagedata pid="37" name="KeepBox4" tags="" position="875,1325" size="100,100">&lt;&lt;set $box4 = &quot;kept&quot;&gt;&gt;
 &lt;&lt;run $boxesKept.push(&quot;Box4&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Step6&quot;&gt;&gt;
@@ -922,17 +944,18 @@ What do you want to do?
 &lt;&lt;goto &quot;Step6&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="39" name="Box5.1" tags="" position="1000,1225" size="100,100">&#39;&#39;Box 5&#39;&#39;
 &lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
-The stubs of press cuttings mostly cover the height of Ms Famous Footballer&#39;s career, with extensive coverage of winning the Gowden Bitt. There are entire issues of newspapers, presumably these feature stories about Ms Famous Footballer. The ring binder contains photographs taken throughout her career, with some group team photographs. It&#39;s not always clear who the photographer was though, as most of them don&#39;t have stamps or markings. The glasses presumably all belong to Ms Famous Footballer, one set has a leg missing, and another set has a broken lens.
+The stubs of press cuttings mostly cover the height of Ms Famous Footballer&#39;s career, with extensive coverage of winning the Gowden Bitt. There are entire issues of newspapers, presumably these feature stories about Ms Famous Footballer. The glasses presumably all belong to Ms Famous Footballer, one set has a leg missing, and another set has a broken lens.
 
-&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
+&lt;&lt;timed 6s&gt;&gt;&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;&lt;&lt;/timed&gt;&gt;
 
-What do you want to do?
-
+&lt;&lt;timed 8s&gt;&gt;What do you want to do?&lt;&lt;/timed&gt;&gt;
+&lt;&lt;timed 10s&gt;&gt;
 [[Keep this box|KeepBox5]]
 
 [[Leave this box|LeaveBox5]]
 
 [[Have a think about it and look at the other boxes|Step6]]
+&lt;&lt;/timed&gt;&gt;
 </tw-passagedata><tw-passagedata pid="40" name="KeepBox5" tags="" position="1000,1325" size="100,100">&lt;&lt;set $box5 = &quot;kept&quot;&gt;&gt;
 &lt;&lt;run $boxesKept.push(&quot;Box5&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Step6&quot;&gt;&gt;
@@ -943,15 +966,16 @@ What do you want to do?
 &lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
 The notebook contains notes on strategy and tactics for football, with a few diagrams and formation scenarios. The pages have been damaged by water at some point, leaving quite a lot of the writing illegible. The iPod seems like a random addition to this box, did it even belong to Ms Famous Footballer? There&#39;s no cables for it, and it&#39;s not clear if it even works still. The random scraps of paper dotted around the box seem to be used as scrap with things like phone numbers and addressed jotted down. The remaining loose papers are all photocopies from printed books, some on football, but others on graphic design.
 
-&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
+&lt;&lt;timed 6s&gt;&gt;&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;&lt;&lt;/timed&gt;&gt;
 
-What do you want to do?
-
-[[Keep this box|KeepBox6]]  
+&lt;&lt;timed 8s&gt;&gt;What do you want to do?&lt;&lt;/timed&gt;&gt;
+&lt;&lt;timed 10s&gt;&gt;
+[[Keep this box|KeepBox6]]
 
 [[Leave this box|LeaveBox6]]
 
 [[Have a think about it and look at the other boxes|Step6]]
+&lt;&lt;/timed&gt;&gt;
 </tw-passagedata><tw-passagedata pid="43" name="KeepBox6" tags="" position="1125,1325" size="100,100">&lt;&lt;set $box6 = &quot;kept&quot;&gt;&gt;
 &lt;&lt;run $boxesKept.push(&quot;Box6&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Step6&quot;&gt;&gt;
@@ -1255,8 +1279,10 @@ You&#39;ve done some research about Ms Famous Footballer and you&#39;ve set asid
 
 
 </tw-passagedata><tw-passagedata pid="54" name="Box1_Item1" tags="" position="500,1775" size="100,100">&#39;&#39;Diaries&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+This first batch of diaries is mostly from the earlier part of the life of Ms Famous Footballer. They seem to start out from around age 16, and contain information on her everyday life. The diaries seem to be in chronological order and have dates noted on the covers. There&#39;s useful content about the clubs she played for over the years and her reflections on this, as well as more personal details about friendships and family life. There&#39;s a little bit of mould on the leather covers of some diaires, but it doesn&#39;t seem to be active.
 
-Fill in some information about the diaries.
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1287,8 +1313,10 @@ Every collection will require different appraisal decisions to be made, no two c
 [[Go to final summary|Step10]]
 
 &lt;&lt;/type&gt;&gt;</tw-passagedata><tw-passagedata pid="58" name="Box1_Item2" tags="" position="500,1850" size="100,100">&#39;&#39;More diaires&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+The next batch of diaries is a bit more haphazard. There is no way to tell what order they could be in without taking time to go through each one. A few have annotations on the outside like &#39;Legal case&#39; and &#39;Trade Union&#39;. Looking at these in particular it becomes clear that Ms Famous Footballer had attempted to bring a legal case against one of her clubs over pay and working conditions. The other notebook has details about attempts to start or join a trade union back in the 1980s. You could spend all day looking through these!
 
-Fill in information about the more diaries.
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1303,8 +1331,10 @@ What do you want to do?
 </tw-passagedata><tw-passagedata pid="60" name="Keep_Box1_Item2" tags="" position="500,1875" size="100,100">&lt;&lt;set $itemDecisions[&quot;Box1_Item2&quot;] = &quot;kept&quot;&gt;&gt;
 &lt;&lt;run $itemsKept.push(&quot;Box1_Item2&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box1Explore&quot;&gt;&gt;</tw-passagedata><tw-passagedata pid="61" name="Box1_Item3" tags="" position="500,1925" size="100,100">&#39;&#39;Correspondence&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+The correspondence is in a dirty and dusty folder, although some of it has spilled out and is crumpled in the box. There are no annotations on the folder to tell you what it might be about. You have a flick through and can pick up dates here and there. There&#39;s nothing very recent there at all. The letters are predominantly from family, wishing Ms Famous Footballer luck at her first professional club, by the looks of things. There are a few birthday and Christmas cards in amongst it all.
 
-Fill in information about the correspondence
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1319,8 +1349,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box1_Item3&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box1Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="64" name="Box1_Item4" tags="" position="500,2000" size="100,100">&#39;&#39;Magazines&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+There&#39;s a mix of magazines here. At the top of the bundle is the pubication &#39;She Kicks&#39;, with a run from 1996 up to fairly recently. Below that you can also see what seems to be batches of newsletters about regional and local women&#39;s football issues. These start out just being 1 or 2 pages long, but later issues are almost 20 pages long. You have a quick flick through everything and they are all still pristine, there have been no annotations or comments added by Ms Famous Footballer or anyone else.
 
-Fill in information about the magazines
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1335,8 +1367,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box1_Item4&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box1Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="67" name="Box2_Item1" tags="" position="625,1775" size="100,100">&#39;&#39;Recipe books&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You see a nice stack of recipe books! They are well used, by the looks of things. There is a heavy preference for cakes and baking, from what you can see. You wonder if Ms Famous Footballer had a favourite recipe...
 
-Fill in information about the recipe books
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1351,8 +1385,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box2_Item1&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box2Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="70" name="Box2_Item2" tags="" position="625,1850" size="100,100">&#39;&#39;Financial papers&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You open the folder of financial and other household papers. You can see documents about boiler servicing and other guarantees for vacuum cleaners, ovens, and other household goods. There are some personal banking statements of Ms Famous Footballer, perhaps 30 years or so old. You can&#39;t see any reason why they&#39;re here, they seem to be randomly dispersed throughout the folder and are incomplete.
 
-Fill in information about the financial papers
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1367,8 +1403,10 @@ What do you want to do?
 &lt;&lt;run $itemsKept.push(&quot;Box2_Item2&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box2Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="73" name="Box2_Item3" tags="" position="625,1925" size="100,100">&#39;&#39;Books&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You can see a small pile of books. You pick up the first in the bundle which is &#39;Go for the Goal: A Champion&#39;s Guide to Winning in Soccer and Life&#39; by Mia Hamm. Beneath that you can see another memoir by Kelly Smith. The rest of the pile appears to be autobiographical books.  At the very bottom of the pile are 3 books written about Ms Famous Footballer. All the books are fairly pristine, but you have a quick flick through them to see if there is any handwriting. A photograph falls out of the Mia Hamm one, it looks to be a photo of the author with Ms Famous Footballer.
 
-Fill in information about the books
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1383,8 +1421,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box2_Item3&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box2Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="76" name="Box2_Item4" tags="" position="625,2000" size="100,100">&#39;&#39;SD card&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You remember that the SD card was in the financial papers folder. There&#39;s nothing written on it, and you don&#39;t have any way of accessing it right now.
 
-Fill in information about the SD card
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1399,8 +1439,10 @@ What do you want to do?
 &lt;&lt;run $itemsKept.push(&quot;Box2_Item4&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box2Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="79" name="Box3_Item1" tags="" position="750,1775" size="100,100">&#39;&#39;Posters&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You unfurl a couple of the posters and can see that they relate to art exhibitions in Germany. You remember from your research that Ms Famous Footballer spent some time playing in Germany, perhaps these date from that time? 
 
-Fill in information about the posters
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1415,8 +1457,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box3_Item1&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box3Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="82" name="Box3_Item2" tags="" position="750,1850" size="100,100">&#39;&#39;Gloves&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You take the six pairs of gloves out of the box and examine them. The fabric is peeling away on most of the palms, although there is one set which is unused and is autographed. You can&#39;t tell if this is Ms Famous Footballer&#39;s autograph or not. You try not to handle the gloves too much because they are a little pungent!
 
-Fill in information about the gloves
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1431,8 +1475,10 @@ What do you want to do?
 &lt;&lt;run $itemsKept.push(&quot;Box3_Item2&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box3Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="85" name="Box3_Item3" tags="" position="750,1925" size="100,100">&#39;&#39;Football shirts&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You open the box to find a small pile of football shirts belonging to the various clubs Ms Famous Footballer played for over the years. It&#39;s not clear if these shirts held a significant value to Ms Famous Footballer. Maybe they were worn on her debut games, or her final games. None of them are signed, and they are otherwise in good condition.
 
-Fill in information about the football shirts
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1447,8 +1493,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box3_Item3&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box3Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="88" name="Box3_Item4" tags="" position="750,2000" size="100,100">&#39;&#39;Medals&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+At the bottom of the box you uncover some medals, with their ribbons all tangled around each other, and a few small trophies. The medals look to be rewards for participation, and aren&#39;t engraved with names or dates. The trophies are a little dented, and the engravings on the plinths are not really legible anymore.
 
-Fill in information about the medals
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1463,8 +1511,10 @@ What do you want to do?
 &lt;&lt;run $itemsKept.push(&quot;Box3_Item4&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box3Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="91" name="Box4_Item1" tags="" position="875,1775" size="100,100">&#39;&#39;Correspondence&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You open the first accordian file to find contracts arranged chronologically. There are multiple copies of some, with revisions and corrections made to the terms and conditions, as well as comments scrawled in the margins. You can also see some letters with a literary agency, but these seem incomplete. Moving to the second accordian file, you see letters addressed to Ms Famous Footballer which are personal and informal, perhaps these are from friends. They seem to stop around the mid 2000s. You find the last accordian file is stuffed with letters, pictures, and photographs from fans. Some of them are very short, with children&#39;s drawings and messages; some others are very lengthy and express gratitude towards Ms Famous Footballer.
 
-Fill in more information about the correspondence
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1479,8 +1529,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box4_Item1&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box4Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="94" name="Box4_Item2" tags="" position="875,1850" size="100,100">&#39;&#39;Drafts&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You can see two file boxes marked as &#39;Drafts - autobiography&#39;. When you open the first file box you find it stuffed with notebooks. Inside each of these is reams and reams of handwritten text, which is quite difficult to read. In the next file box you find bundles of typewritten text, presumably taken from the notebooks. There are some photographs and press cuttings dispersed throughout the sheets of paper, perhaps inserted at points relevant to the text.
 
-Fill in more information about the drafts
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1495,8 +1547,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box4_Item2&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box4Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="97" name="Box4_Item3" tags="" position="875,1925" size="100,100">&#39;&#39;Research notes&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You lift out a grubby folder labelled &#39;research notes&#39;. Inside are photocopies of diaries... maybe you already saw the originals of these in another box at some point. There are also photocopies of some published books that look to be footballing memoirs. There are notes in the margins off all of the photocopies, and some parts of text look to have been underlined. You also find some old matchday programmes stuffed into the back of this folder. They are now very crumpled and won&#39;t lie flat.  
 
-Fill in more information about the research notes
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1511,8 +1565,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box4_Item3&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box4Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="100" name="Box4_Item4" tags="" position="875,2000" size="100,100">&#39;&#39;Photographs&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+At the very bottom of the box you unearth a packet of developed photographs, as well as some loose photographs. You take a look at the photographs in the packet and note that it seems to be of a party or awards ceremony. Going by the fashion choices you think this was around 2010, but the photographer wasn&#39;t very good or was a little bit tipsy, because things are quite blurry. The loose photographs are a mixture of different sizes, and are in black and white, and colour. These are mostly action shots of Ms Famous Footballer during her career. You notice some team photographs as well. For all the photographs, it&#39;s not clear who the photographer was, as most of them don&#39;t have stamps or markings.
 
-Fill in more information about the photographs
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1527,8 +1583,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box4_Item4&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box4Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="103" name="Box5_Item1" tags="" position="1000,1775" size="100,100">&#39;&#39;Newspapers&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+Piled on the top of the box you can see entire issues of newspapers, as well as bundles of single press clippings. The newspapers are crumbling around the edges, are a bit discoloured, and have a damp smell. You can see that they all appear to be issues from national titles. The single press clippings relate to games played by Ms Famous Footballer, especially during the time she was captain of the national team. It&#39;s not clear which newspapers these have been taken from specifically. You can see that there is a small bundle wrapped in an elastic band which is solely coverage of the Gowden Bitt being awarded to Ms Famous Footballer.
 
-Fill in more information about the newspapers
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1543,8 +1601,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box5_Item1&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box5Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="106" name="Box5_Item2" tags="" position="1000,1850" size="100,100">&#39;&#39;Glasses&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You can see several sets of loose glasses rattling around the box. There doesn&#39;t seem to be anything exceptional about these, and a few sets are broken.
 
-Fill in more information about the glasses
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1559,8 +1619,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box5_Item2&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box5Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="109" name="Box5_Item3" tags="" position="1000,1925" size="100,100">&#39;&#39;Notebooks&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+These notebooks look to be brand new and unused. You flick through and find nothing written on them, and no surprises fall out! There is no title on the cover to indicate what they might have been intended for.
 
-Fill in more information about the notebooks
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1575,8 +1637,10 @@ What do you want to do?
 &lt;&lt;run $itemsLeft.push(&quot;Box5_Item3&quot;)&gt;&gt;
 &lt;&lt;goto &quot;Box5Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="112" name="Box5_Item4" tags="" position="1000,2000" size="100,100">&#39;&#39;Ring binder&#39;&#39;
+&lt;&lt;set $AppraisalKnowledge += 1&gt;&gt;
+You can see that this ring binder has a sticker which reads &#39;Action shots&#39;. You open it to find that there are reams and ream of empty polypockets, although it looks like a few at the end might have something in them. You flick to the end to find some matchday programmes. A bit further on you find a handwritten letter from Dolly Parton, expressing how impressed she is with the career of Ms Famous Footballer.
 
-Fill in more information about the ring binder
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1592,7 +1656,9 @@ What do you want to do?
 &lt;&lt;goto &quot;Box5Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="115" name="Box6_Item1" tags="" position="1125,1775" size="100,100">&#39;&#39;Notes&#39;&#39;
 
-Fill in more information about the notes
+You pick up the notebook on the top of the crate. It feels a little damp to the touch, and doesn&#39;t smell great either. You flick it open and see gameplay sets and tactics, as well as pages and pages of different set piece routines with the names of various players. All of this is handwritten. Some of the pages have been damaged by water, so the writing is all blurry.
+
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1608,7 +1674,9 @@ What do you want to do?
 &lt;&lt;goto &quot;Box6Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="118" name="Box6_Item2" tags="" position="1125,1850" size="100,100">&#39;&#39;Old iPod&#39;&#39;
 
-Fill in more information about the old iPod
+You pick up the iPod from the bottom of the box, it almost looks like it has just fallen in here at some point. There are no headphones or cables for it. It doesn&#39;t turn on. You can only assume this once belonged to Ms Famous Footballer.
+
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1624,7 +1692,9 @@ What do you want to do?
 &lt;&lt;goto &quot;Box6Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="121" name="Box6_Item3" tags="" position="1125,1925" size="100,100">&#39;&#39;Random bits&#39;&#39;
 
-Fill in more information about the random bits
+You can see random scraps and loose bits of paper throughout the box. They appear to contain random, short notes and things like phone numbers and addresses. It&#39;s not immediately clear what their actual purpose is.
+
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1640,7 +1710,9 @@ What do you want to do?
 &lt;&lt;goto &quot;Box6Explore&quot;&gt;&gt;
 </tw-passagedata><tw-passagedata pid="124" name="Box6_Item4" tags="" position="1125,2000" size="100,100">&#39;&#39;Loose papers&#39;&#39;
 
-Fill in more information about the loose papers
+You can see more loose papers, but these ones look like scraps and fragments of photocopies from books. There&#39;s no complete chapters or anything like that. Upon closer inspection you can see that the photocopies all relate to football tactics and Bauhaus design.
+
+&#39;&#39;Appraisal knowledge: $AppraisalKnowledge&#39;&#39;
 
 What do you want to do?
 
@@ -1656,9 +1728,8 @@ What do you want to do?
 &lt;&lt;goto &quot;Box6Explore&quot;&gt;&gt;
 
 </tw-passagedata><tw-passagedata pid="127" name="Step10" tags="" position="1250,1550" size="100,100">&lt;p style=&quot;text-align: center; font-size: 1.4em; font-weight: bold;&quot;&gt;🎉 Congratulations! 🎉&lt;br&gt;You have reached the end of the appraisal game!&lt;/p&gt;
-&lt;p style=&quot;text-align: center; font-size: 1em; font-weight: bold;&quot;&gt;Appraisal knowledge: $AppraisalKnowledge&lt;/p&gt;
+&lt;p style=&quot;text-align: center; font-size: 1em; font-weight: bold;&quot;&gt;Appraisal knowledge: $AppraisalKnowledge&lt;/p&gt;&lt;&lt;set _totalItems = 24&gt;&gt;&lt;&lt;set _totalLeft = _totalItems - $itemsKept.length&gt;&gt;
 &lt;div style=&quot;display: flex; gap: 2em;&quot;&gt;
-
 &lt;!-- Kept Items --&gt;
 &lt;div style=&quot;
   flex: 1;
@@ -1676,29 +1747,39 @@ What do you want to do?
   &lt;/ul&gt;
 &lt;/div&gt;
 
-
-  &lt;!-- Left Items --&gt;
-  &lt;div style=&quot;
-    flex: 1;
-    border-left: 10px solid #a609bc;
-    background: #f3e5f5;              
-	padding: 0.3em 1em 1em 1em;
-    border-radius: 6px;
-    color: #631536;                   
-  &quot;&gt;
-    &lt;h3 style=&quot;color: #631536; margin-bottom: 0.3em;&quot;&gt;🗑️ You Left (&lt;&lt;= $itemsLeft.length &gt;&gt;)&lt;/h3&gt;
-      &lt;ul style=&quot;margin-top: 0;&quot;&gt;
-      &lt;&lt;for _item range $itemsLeft&gt;&gt;
-        &lt;li&gt;&lt;&lt;= $itemDescriptions[_item] &gt;&gt;&lt;/li&gt;
+&lt;!-- Left Items --&gt;
+&lt;div style=&quot;
+  flex: 1;
+  border-left: 10px solid #a609bc;
+  background: #f3e5f5;              
+  padding: 0.3em 1em 1em 1em;
+  border-radius: 6px;
+  color: #631536;                   
+&quot;&gt;
+  &lt;h3 style=&quot;color: #631536; margin-bottom: 0.3em;&quot;&gt;🗑️ You Left (&lt;&lt;= _totalLeft &gt;&gt;)&lt;/h3&gt;
+  &lt;ul style=&quot;margin-top: 0;&quot;&gt;
+    &lt;&lt;for _item range $itemsLeft&gt;&gt;
+      &lt;li&gt;&lt;&lt;= $itemDescriptions[_item] &gt;&gt;&lt;/li&gt;
+    &lt;&lt;/for&gt;&gt;
+    &lt;&lt;for _box range $boxesLeft&gt;&gt;
+      &lt;&lt;for _item range $boxItemsMap[_box]&gt;&gt;
+        &lt;&lt;if !$itemsLeft.includes(_item)&gt;&gt;
+          &lt;li&gt;&lt;&lt;= $itemDescriptions[_item] &gt;&gt;&lt;/li&gt;
+        &lt;&lt;/if&gt;&gt;
       &lt;&lt;/for&gt;&gt;
-    &lt;/ul&gt;
-  &lt;/div&gt;
+    &lt;&lt;/for&gt;&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
 &lt;/div&gt;
 &lt;!-- Summary --&gt;
 &lt;p style=&quot;text-align: center; font-size: 1.1em;&quot;&gt;
-  Total items reviewed: &lt;strong&gt;&lt;&lt;= $itemsKept.length + $itemsLeft.length &gt;&gt;&lt;/strong&gt;&lt;br&gt;
-  That’s &lt;strong&gt;&lt;&lt;= Math.round(($itemsKept.length / 24) * 100) &gt;&gt;%&lt;/strong&gt; kept and &lt;strong&gt;&lt;&lt;= Math.round(($itemsLeft.length / 24) * 100) &gt;&gt;%&lt;/strong&gt; left.
-&lt;/p&gt;</tw-passagedata><tw-passagedata pid="128" name="StoryInit" tags="" position="300,0" size="100,100">&lt;&lt;set $visitedRooms to []&gt;&gt;
+  Total items: &lt;strong&gt;&lt;&lt;= _totalItems &gt;&gt;&lt;/strong&gt;&lt;br&gt;
+  Kept: &lt;strong&gt;&lt;&lt;= $itemsKept.length &gt;&gt;&lt;/strong&gt;
+  (&lt;strong&gt;&lt;&lt;= Math.round(($itemsKept.length / _totalItems) * 100) &gt;&gt;%&lt;/strong&gt;)&lt;br&gt;
+  Left: &lt;strong&gt;&lt;&lt;= _totalLeft &gt;&gt;&lt;/strong&gt;
+  (&lt;strong&gt;&lt;&lt;= Math.round((_totalLeft / _totalItems) * 100) &gt;&gt;%&lt;/strong&gt;)
+&lt;/p&gt;
+</tw-passagedata><tw-passagedata pid="128" name="StoryInit" tags="" position="300,0" size="100,100">&lt;&lt;set $visitedRooms to []&gt;&gt;
 
 &lt;&lt;set $box1 to &quot;available&quot;&gt;&gt;
 &lt;&lt;set $box2 to &quot;available&quot;&gt;&gt;
