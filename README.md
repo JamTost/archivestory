@@ -1,2 +1,2 @@
 # archivestory
-We'll see how this goes.
+I don't know what I'm doing, more than half of the time.
